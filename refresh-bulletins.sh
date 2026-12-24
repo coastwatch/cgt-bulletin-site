@@ -60,7 +60,7 @@ PY
 cd "$SITE_DIR"
 if ! git diff --quiet; then
     log "Changes detected, committing and pushing..."
-    git add index.html industry.html executive.html visual.html roslinct.html
+    git add index.html industry.html executive.html visual.html roslinct.html verification/
     git commit -m "Auto-refresh: update all timestamps — $(date '+%Y-%m-%d %H:%M')"
     # Never let a missing/expired credential break the cron run silently.
     # GIT_TERMINAL_PROMPT=0 makes git fail fast with a clear error instead of hanging.
